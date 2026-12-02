@@ -49,8 +49,9 @@ export const about = {
   eyebrow: "About me",
   headline: ["Research-led.", "Results-minded."],
   paragraphs: [
-    "I'm A Rahim, a Digital Marketing Specialist based in Madurai, India. At Craitrix Technologies, my work also supports Cryptiecraft, a Craitrix group company.",
-    "I focus on practical SEO work, organic content, social media planning and product marketing communication. My earlier background in verification and quality taught me to value accuracy and structured analysis.",
+    "I'm Rahim, a Digital Marketing Specialist with 2 years of experience in SEO, content marketing, social media marketing, and product marketing across Blockchain & Crypto, Fintech, SaaS, and On-Demand App industries.",
+    "I manage SEO and digital marketing activities for Craitrix Technologies and Cryptiecraft, focusing on organic visibility, content strategy, technical SEO, and performance analysis. I also work on product marketing for HRMS and marketing tools, along with social media marketing, personal branding, and LinkedIn lead generation.",
+    "My previous 5 years in Background Verification strengthened my research, analytical, and quality management skills."
   ],
   industries: [
     { label: "Blockchain & Crypto", icon: "blockchain" },
